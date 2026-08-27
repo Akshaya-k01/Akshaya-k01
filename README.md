@@ -1,4 +1,4 @@
-# Hi, I'm Akshaya 👋
+# Hi, I'm Akshaya Keshampet 👋
 
 ### IT Graduate | Aspiring Software Developer | AI/ML & Full-Stack Development | Python • React • Flask 
 
